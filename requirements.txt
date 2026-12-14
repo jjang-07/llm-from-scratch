@@ -1,0 +1,8 @@
+torch
+tiktoken
+numpy
+matplotlib
+jupyter
+ipykernel
+tqdm
+pytest

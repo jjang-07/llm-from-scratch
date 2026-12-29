@@ -1,6 +1,6 @@
 # llm-from-scratch
 
-My from-scratch implementation of a GPT-style LLM, later extended into a tiny VLM.
+My from-scratch implementation of a GPT-style LLM, later finetuned into a Stanford Lingo model.
 
 ## Progress
 
